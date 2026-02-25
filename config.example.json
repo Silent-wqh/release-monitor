@@ -1,0 +1,17 @@
+{
+  "repo_owner": "openai",
+  "repo_name": "codex",
+  "github_api_base": "https://api.github.com",
+  "check_prerelease": false,
+  "check_draft": false,
+  "bark_push_url": "https://your-bark-host:8443/your-device-key",
+  "notify_sound": "",
+  "notify_group": "codex-cli",
+  "state_path": "./state/state.json",
+  "log_path": "./logs/watcher.log",
+  "min_retry_interval_hours": 3,
+  "max_retry_attempts_per_tag": 8,
+  "http_timeout_seconds": 10,
+  "log_max_bytes": 5242880,
+  "log_backup_count": 3
+}
