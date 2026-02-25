@@ -1,0 +1,5 @@
+# Run every hour at minute 0.
+0 * * * * cd /ABSOLUTE/PATH/TO/REPO && mkdir -p ./logs && python3 watcher.py --config ./config.json --check >> ./logs/cron.log 2>&1
+
+# Optional: force one notification (manual run, not for cron)
+# cd /ABSOLUTE/PATH/TO/REPO && python3 watcher.py --config ./config.json --force-notify
